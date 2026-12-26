@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { dictionaries } from "@/lib/content";
 import { CLINIC_NAME } from "@/lib/constants";
 
+export const dynamic = "force-static";
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: dictionaries.ro.meta.title,

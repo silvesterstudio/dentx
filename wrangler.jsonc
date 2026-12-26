@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dentx",
+  "main": "cloudflare/worker.ts",
+  "compatibility_date": "2026-12-01",
+  // Keep variables that were set in the Cloudflare dashboard on each deploy.
+  "keep_vars": true,
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  }
+  // Secrets (set in the dashboard, never here): TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+}

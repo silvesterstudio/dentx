@@ -5,6 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:cf": "CF_BUILD=1 next build && node scripts/cf-images.mjs",
+    "deploy:cf": "npm run build:cf && wrangler deploy",
     "start": "next start",
     "lint": "eslint"
   },
@@ -22,7 +24,9 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.7",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.177.0"
   }
 }

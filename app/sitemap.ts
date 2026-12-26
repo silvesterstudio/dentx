@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/constants";
 
+export const dynamic = "force-static";
+
 // RO homepage at "/" and RU at "/ru" — each listed with the full set of language
 // alternates Google expects for a multilingual site.
 const languages = {
